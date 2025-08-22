@@ -1,0 +1,1 @@
+# Bear_Google_VoiceLog
